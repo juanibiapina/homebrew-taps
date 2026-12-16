@@ -1,25 +1,25 @@
 class Deltoids < Formula
   desc "Tools for reviewing code in the agentic era"
   homepage "https://github.com/juanibiapina/deltoids"
-  version "0.21.0"
+  version "0.22.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/juanibiapina/deltoids/releases/download/v0.21.0/deltoids-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "e14ca1b05d14a5a24f593da2b4acfe84dd7b1fc7bc8b2112a0e3fa6cc5a63fc7"
+      url "https://github.com/juanibiapina/deltoids/releases/download/v0.22.0/deltoids-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "0b0c6a94c42f4ffdd6cc8480b23c4680e7004d6c2c35d0ff40fe989c7ebd8a9e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/juanibiapina/deltoids/releases/download/v0.21.0/deltoids-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "7b2297c19067498f18bc593590494467e2b349395f65c49f91c09514cf89d372"
+      url "https://github.com/juanibiapina/deltoids/releases/download/v0.22.0/deltoids-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "260bb3458a7b910493679d7477ec7c3d2c0a5adca8892550c720a717964e16b4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/juanibiapina/deltoids/releases/download/v0.21.0/deltoids-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2a743110e233527f933a5f18db79cf89e1f3daefa2c19959f5844e69a3832e66"
+      url "https://github.com/juanibiapina/deltoids/releases/download/v0.22.0/deltoids-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "72c137eb43000e709b538a702dfd2f2c04e73dce0b33021e31e65d5b311821cc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/juanibiapina/deltoids/releases/download/v0.21.0/deltoids-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5896fee035175e31032d62af20fa86ed76b97e826346440a4959e4481ee0f116"
+      url "https://github.com/juanibiapina/deltoids/releases/download/v0.22.0/deltoids-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2c90b3c1410757a0fa7af1b028ecbff1ee718101770b288b1ebcc923f2259276"
     end
   end
   license "MIT"
