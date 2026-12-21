@@ -11,7 +11,7 @@ class Mcpli < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/juanibiapina/mcpli/releases/download/v1.3.1/mcpli_1.3.1_darwin_amd64.tar.gz"
-      sha256 "479d31ca9973ea230153e3749bf3217a26f0b37bff0cf40b6f7f2d4647ca57c3"
+      sha256 "c22253eddae2d04979b613caaa2e07bf76bfb336c8134966c5a4760cf32517fa"
 
       define_method(:install) do
         bin.install "mcpli"
@@ -19,7 +19,7 @@ class Mcpli < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/juanibiapina/mcpli/releases/download/v1.3.1/mcpli_1.3.1_darwin_arm64.tar.gz"
-      sha256 "2e40e1fa3a02747a73bcd1e7363946fd289c4b498a6beb63ffc45662ebfaecb5"
+      sha256 "ce19a058bfba510ede31bfbb8e393e0c00dd441b1743deb0458e3ada9d545ca0"
 
       define_method(:install) do
         bin.install "mcpli"
@@ -30,14 +30,14 @@ class Mcpli < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/juanibiapina/mcpli/releases/download/v1.3.1/mcpli_1.3.1_linux_amd64.tar.gz"
-      sha256 "71a73bee681188bfd709ef5182b46df94c06f45d64c1fecd206c9c493c23224d"
+      sha256 "db8d9bba04841224b18d81f9e0e00f1cdbdab3b788c72856d946fce7865c33b1"
       define_method(:install) do
         bin.install "mcpli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/juanibiapina/mcpli/releases/download/v1.3.1/mcpli_1.3.1_linux_arm64.tar.gz"
-      sha256 "79461b96b1e6ea8e62842b6d81bbc3dfd9031ad85a9623179c266f52b864715c"
+      sha256 "8a2aab5ec7d7f356496bc8d0739dc3e7329b3e98f764b53ae9fe569faa6d5682"
       define_method(:install) do
         bin.install "mcpli"
       end
