@@ -5,13 +5,13 @@
 class Gob < Formula
   desc "Background job management for HUMANs and AGENTs"
   homepage "https://github.com/juanibiapina/gob"
-  version "3.10.0"
+  version "3.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/juanibiapina/gob/releases/download/v3.10.0/gob_3.10.0_darwin_amd64.tar.gz"
-      sha256 "d970f9e383ee6a66945d767ed272a1619cb8a922e86d9835eecedc4453221456"
+      url "https://github.com/juanibiapina/gob/releases/download/v3.10.1/gob_3.10.1_darwin_amd64.tar.gz"
+      sha256 "67ed71aef6bfa06239e97628929a06563fafb6cfa7e09eaa319f40e5ab33fa65"
 
       define_method(:install) do
         bin.install "gob"
@@ -21,8 +21,8 @@ class Gob < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/juanibiapina/gob/releases/download/v3.10.0/gob_3.10.0_darwin_arm64.tar.gz"
-      sha256 "dcd957df521e74efc3834b01954d0a2838ed83ad9373726d2b701e2086734029"
+      url "https://github.com/juanibiapina/gob/releases/download/v3.10.1/gob_3.10.1_darwin_arm64.tar.gz"
+      sha256 "fedd47ee7e4b0399112fa6900d126c06c3249069219e860172e0d17b99f7e311"
 
       define_method(:install) do
         bin.install "gob"
@@ -35,8 +35,8 @@ class Gob < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juanibiapina/gob/releases/download/v3.10.0/gob_3.10.0_linux_amd64.tar.gz"
-      sha256 "bc3c3920f170673caefe357ee11a90e72180b69285a217f9442c1a48418ea745"
+      url "https://github.com/juanibiapina/gob/releases/download/v3.10.1/gob_3.10.1_linux_amd64.tar.gz"
+      sha256 "c28a5023681eb416603cc026fa741987da51b62310f5a44f6996116c57ee05ab"
       define_method(:install) do
         bin.install "gob"
         bash_completion.install "completions/gob.bash" => "gob"
@@ -45,8 +45,8 @@ class Gob < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juanibiapina/gob/releases/download/v3.10.0/gob_3.10.0_linux_arm64.tar.gz"
-      sha256 "e4bc952a38b1e921b5c7e9186aff6709a397554077a8201fd3ede1ee204cc763"
+      url "https://github.com/juanibiapina/gob/releases/download/v3.10.1/gob_3.10.1_linux_arm64.tar.gz"
+      sha256 "df1ac5a91da8b6573ee285c10129c30b1417e95e0c7c3d98afb0a4a55834346c"
       define_method(:install) do
         bin.install "gob"
         bash_completion.install "completions/gob.bash" => "gob"
