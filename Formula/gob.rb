@@ -5,29 +5,29 @@
 class Gob < Formula
   desc "Background job management for HUMANs and AGENTs"
   homepage "https://github.com/juanibiapina/gob"
-  version "4.0.0"
+  version "4.0.1"
   license "MIT"
 
   on_macos do
     depends_on macos: :sequoia
     on_intel do
-      url "https://github.com/juanibiapina/gob/releases/download/v4.0.0/gob_4.0.0_darwin_amd64.tar.gz"
-      sha256 "405dca3581fa807abbd88a53285c6d995349479406b72b04a58e5af92719551c"
+      url "https://github.com/juanibiapina/gob/releases/download/v4.0.1/gob_4.0.1_darwin_amd64.tar.gz"
+      sha256 "f9292b44aee51674dbb34f2d6615703f825243e417e833c5a3e839ca703fff4b"
     end
     on_arm do
-      url "https://github.com/juanibiapina/gob/releases/download/v4.0.0/gob_4.0.0_darwin_arm64.tar.gz"
-      sha256 "b172389ef1b3e22dafb3dcd2b3b6b23537046841cd38805413588e1e2126b053"
+      url "https://github.com/juanibiapina/gob/releases/download/v4.0.1/gob_4.0.1_darwin_arm64.tar.gz"
+      sha256 "2c02ec1f6f095a364e9fbe3a53be2e7f9dce3144a770b3b4ac5d7fa4a9e718dd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/juanibiapina/gob/releases/download/v4.0.0/gob_4.0.0_linux_amd64.tar.gz"
-      sha256 "98b27d18ad28c8fb7922c0c6bd2ccb1ef87b8e2dd6877c03d370036959190fad"
+      url "https://github.com/juanibiapina/gob/releases/download/v4.0.1/gob_4.0.1_linux_amd64.tar.gz"
+      sha256 "9d4693bdce3ca751b0961ec94435c9fe62917942abb616d1728c355358b918a9"
     end
     on_arm do
-      url "https://github.com/juanibiapina/gob/releases/download/v4.0.0/gob_4.0.0_linux_arm64.tar.gz"
-      sha256 "2deb253f8013a7623a4138a06f1c6463793e48ef7e582acbf45dfac0c48de546"
+      url "https://github.com/juanibiapina/gob/releases/download/v4.0.1/gob_4.0.1_linux_arm64.tar.gz"
+      sha256 "385992c9d420cfc6bfac28c9e05e646049f3950b6786909a8d8809497f62ddcc"
     end
   end
 
